@@ -1,0 +1,28 @@
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\bin\Debug\net8.0\MyApp.exe
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\bin\Debug\net8.0\MyApp.deps.json
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\bin\Debug\net8.0\MyApp.runtimeconfig.json
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\bin\Debug\net8.0\MyApp.dll
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\bin\Debug\net8.0\MyApp.pdb
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.AssemblyInfoInputs.cache
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.AssemblyInfo.cs
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.csproj.CoreCompileInputs.cache
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.dll
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\obj\Debug\net8.0\refint\MyApp.dll
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.pdb
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.genruntimeconfig.cache
+C:\Users\taihou\Desktop\шб\01\пр\MyApp\obj\Debug\net8.0\ref\MyApp.dll
+D:\фу\учеба актуальное\шб\01\пр\MyApp\bin\Debug\net8.0\MyApp.exe
+D:\фу\учеба актуальное\шб\01\пр\MyApp\bin\Debug\net8.0\MyApp.deps.json
+D:\фу\учеба актуальное\шб\01\пр\MyApp\bin\Debug\net8.0\MyApp.runtimeconfig.json
+D:\фу\учеба актуальное\шб\01\пр\MyApp\bin\Debug\net8.0\MyApp.dll
+D:\фу\учеба актуальное\шб\01\пр\MyApp\bin\Debug\net8.0\MyApp.pdb
+D:\фу\учеба актуальное\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\фу\учеба актуальное\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.AssemblyInfoInputs.cache
+D:\фу\учеба актуальное\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.AssemblyInfo.cs
+D:\фу\учеба актуальное\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.csproj.CoreCompileInputs.cache
+D:\фу\учеба актуальное\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.dll
+D:\фу\учеба актуальное\шб\01\пр\MyApp\obj\Debug\net8.0\refint\MyApp.dll
+D:\фу\учеба актуальное\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.pdb
+D:\фу\учеба актуальное\шб\01\пр\MyApp\obj\Debug\net8.0\MyApp.genruntimeconfig.cache
+D:\фу\учеба актуальное\шб\01\пр\MyApp\obj\Debug\net8.0\ref\MyApp.dll
